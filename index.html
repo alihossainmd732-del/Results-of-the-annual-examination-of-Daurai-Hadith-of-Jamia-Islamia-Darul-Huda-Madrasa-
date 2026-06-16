@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বার্ষিক পরীক্ষার ফলাফল - দাওরায়ে হাদিস</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { font-family: 'Arial', sans-serif; background-color: #f0f2f5; margin: 0; padding: 20px; display: flex; justify-content: center; align-items: center; min-height: 100vh; }
+        .main-container { width: 100%; max-width: 650px; background-color: #ffffff; border: 1px solid #dcdcdc; border-radius: 8px; padding: 20px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); }
+        .header-section { text-align: center; margin-bottom: 25px; border-bottom: 2px dashed #00796b; padding-bottom: 15px; }
+        .logo-img { width: 80px; height: 80px; display: block; margin: 0 auto 15px auto; border-radius: 50%; object-fit: cover; border: 2px solid #00796b; }
+        .institution-name { font-size: 20px; font-weight: bold; color: #004d40; margin: 5px 0; }
+        .address { font-size: 14px; color: #444; margin: 3px 0; }
+        .official-phone { font-size: 14px; color: #00796b; font-weight: bold; margin: 3px 0; }
+        .exam-title { font-size: 16px; font-weight: bold; color: #111; margin: 15px 0; background-color: #f4f4f4; padding: 8px; border-radius: 4px; }
+        
+        /* Accordion Styles */
+        .accordion-item { border: 1px solid #b2dfdb; border-radius: 6px; margin-bottom: 12px; overflow: hidden; }
+        .accordion-header { background-color: #e0f2f1; padding: 15px; font-size: 15px; font-weight: bold; color: #004d40; display: flex; justify-content: space-between; align-items: center; cursor: pointer; user-select: none; }
+        .accordion-header:hover { background-color: #b2dfdb; }
+        .student-meta { display: flex; gap: 10px; align-items: center; }
+        .rank-badge { background-color: #00796b; color: white; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+        .general-badge { background-color: #78909c; color: white; padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+        .arrow { font-size: 14px; color: #000000; transition: transform 0.2s; }
+        .accordion-content { display: none; padding: 15px; background-color: #ffffff; border-top: 1px solid #b2dfdb; }
+        
+        /* Specific Student Card Header */
+        .card-madrasa-name { font-size: 15px; font-weight: bold; color: #004d40; text-align: center; margin-bottom: 10px; background-color: #f0f9f8; padding: 6px; border-radius: 4px; border: 1px solid #b2dfdb; }
+        
+        /* Tables Styles */
+        .info-table, .marks-table { width: 100%; border-collapse: collapse; margin-bottom: 15px; font-size: 13.5px; }
+        .info-table td { border: 1px solid #cccccc; padding: 8px; width: 25%; }
+        .label { background-color: #f9f9f9; font-weight: bold; }
+        .marks-table th { background-color: #00796b; color: white; padding: 8px; border: 1px solid #004d40; }
+        .marks-table td { border: 1px solid #cccccc; padding: 8px; text-align: center; }
+        .total-row { background-color: #e0f2f1; font-weight: bold; color: #004d40; }
+    </style>
+</head>
+<body>
+
+<div class="main-container">
+    <!-- মাদরাসা হেডার সেকশন -->
+    <div class="header-section">
+        <img src="Tft.png" alt="Logo" class="logo-img">
+        <div class="institution-name">জামিয়া ইসলামিয়া দারুল হুদা ও নূরে মদিনা আদর্শ কওমি মাদরাসা</div>
+        <div class="address">বিভাগ : দাওরায়ে হাদিস</div>
+        <div class="official-phone">অফিশিয়াল নাম্বার: ০১৯৪০৩৫৮৪৭৭, ০১৮৩০১৯৯৯৫৩</div>
+        <div class="exam-title">বার্ষিক পরীক্ষার ফলাফল ১৪৪৬ ও ১৪৪৭ হি. ২০২৫ ও ২০২৬ ইং</div>
+    </div>
+
+    <!-- ১. সুমাইয়া ইসলাম মাবিয়া (১ম স্থান) - মেয়ে -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="rank-badge">১ম-মুমতাজ</span>
+                <span>সুমাইয়া ইসলাম মাবিয়া</span>
+            </div>
+            <div>গড়: ৮০.০০ | মোট: ৬৪০ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">নূরে মদিনা আদর্শ ক্বওমি মহিলা মাদ্রাসা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>৬</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৭৯</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৭২</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৮৫</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৭৭</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৭৩</td></tr>
+                <tr><td>আবু دাউد</td><td>৭০</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৯৩</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৯১</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৬৪০</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৮০.০০</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ২. সানাউল্লাহ (২য় স্থান) - ছেলে -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="rank-badge">২য়-জাইয়্যিদ জিদ্দান</span>
+                <span>সানাউল্লাহ</span>
+            </div>
+            <div>গড়: ৭৫.৩৭ | মোট: ৬০৩ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">জামিয়া ইসলামিয়া দারুল হুদা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>২</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৮০</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৬৫</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৯০</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৫০</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৬০</td></tr>
+                <tr><td>আবু دাউد</td><td>৮৫</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৮৭</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৮৬</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৬০৩</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৭৫.৩৭</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ৩. মিজানুর রহমান (৩য় স্থান) - ছেলে -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="rank-badge">৩য়-জায়্যিদ জিদ্দান</span>
+                <span>মিজানুর রহমান</span>
+            </div>
+            <div>গড়: ৬৮.৮৭ | মোট: ৫৫১ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">জামিয়া ইসলামিয়া দারুল হুদা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>৪</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৮৫</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৭২</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৭২</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৩৫</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৪০</td></tr>
+                <tr><td>আবু دাউد</td><td>৭৫</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৮৫</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৮৭</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৫৫১</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৬৮.৮৭</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ৪. সুমাইয়া আক্তার - মেয়ে (৪র্থ সর্বোচ্চ নম্বর) -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="general-badge">৪র্থ-জায়্যিদ</span>
+                <span>সুমাইয়া আক্তার</span>
+            </div>
+            <div>গড়: ৬৬.১২ | মোট: ৫২৯ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">নূরে মদিনা আদর্শ ক্বওমি মহিলা মাদ্রাসা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>৭</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৫০</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৫৫</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৭০</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৭৫</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৭৭</td></tr>
+                <tr><td>আবু دাউد</td><td>৬৫</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৭২</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৬৫</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৫২৯</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৬৬.১২</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ৫. ইসমাইল হোসাইন - ছেলে (৫ম সর্বোচ্চ নম্বর) -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="general-badge">৫ম-জায়্যিদ</span>
+                <span>ইসমাইল হোসাইন</span>
+            </div>
+            <div>গড়: ৬৪.৭৫ | মোট: ৫১৮ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">জামিয়া ইসলামিয়া দারুল হুদা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>১</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৭৫</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৬৬</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৬৫</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৩৫</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৪০</td></tr>
+                <tr><td>আবু دাউد</td><td>৮০</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৭৫</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৮২</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৫১৮</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৬৪.৭৫</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ৬. রিদুয়ান হোসেন - ছেলে (৬ষ্ঠ সর্বোচ্চ নম্বর) -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="general-badge">৬ষ্ঠ-জায়্যিদ</span>
+                <span>রিদুয়ান হোসেন</span>
+            </div>
+            <div>গড়: ৬০.৩৭ | মোট: ৪৮৩ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">জামিয়া ইসলামিয়া দারুল হুদা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>৫</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৫০</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৬০</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৬০</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৪৭</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৫০</td></tr>
+                <tr><td>আবু دাউد</td><td>৮০</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৫৪</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৮২</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৪৮৩</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৬০.৩৭</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- ৭. মিনহাজুল ইসলাম - ছেলে (৭ম সর্বোচ্চ নম্বর) -->
+    <div class="accordion-item">
+        <div class="accordion-header" onclick="toggleAccordion(this)">
+            <div class="student-meta">
+                <span class="general-badge">৭ম-জায়্যিদ</span>
+                <span>মিনহাজুল ইসলাম</span>
+            </div>
+            <div>গড়: ৬০.১২ | মোট: ৪৮১ <span class="arrow">▼</span></div>
+        </div>
+        <div class="accordion-content">
+            <div class="card-madrasa-name">জামিয়া ইসলামিয়া দারুল হুদা</div>
+            <table class="info-table">
+                <tr><td class="label">ক্রমিক নং</td><td>৩</td><td class="label">বিভাগ</td><td>دाওরায়ে হাদিস</td></tr>
+            </table>
+            <table class="marks-table">
+                <tr><th>কিতাবের নাম</th><th>প্রাপ্ত নম্বর</th></tr>
+                <tr><td>কুরআন শরীফ</td><td>৮০</td></tr>
+                <tr><td>তিরমিজি শরীফ</td><td>৬০</td></tr>
+                <tr><td>বুখারী ১ম</td><td>৩৫</td></tr>
+                <tr><td>বুখারী ২য়</td><td>৬৫</td></tr>
+                <tr><td>মুসলিম শরীফ</td><td>৭২</td></tr>
+                <tr><td>আবু دাউد</td><td>৫২</td></tr>
+                <tr><td>ইবনে মাজাহ ও নাসাঈ</td><td>৬০</td></tr>
+                <tr><td>মুয়াত্তাঈন ও ত্বহাবী</td><td>৫৭</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">মোট নম্বর</td><td>৪৮১</td></tr>
+                <tr class="total-row"><td style="text-align:right; padding-right:10px;">গড় নম্বর</td><td>৬০.১২</td></tr>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function toggleAccordion(header) {
+        const content = header.nextElementSibling;
+        const arrow = header.querySelector('.arrow');
+        
+        if (content.style.display === "block") {
+            content.style.display = "none";
+            arrow.textContent = "▼";
+        } else {
+            content.style.display = "block";
+            arrow.textContent = "▲";
+        }
+    }
+</script>
+
+</body>
+                                        </html>
+
